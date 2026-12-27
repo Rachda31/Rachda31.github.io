@@ -3,10 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Abderrahmane Rachda – Consultant Cybersécurité</title>
-<meta name="description" content="Abderrahmane Rachda – Ingénieur cybersécurité : GRC, gestion des risques et réponse aux incidents. NIST CSF, ISO/IEC 27001.">
-<meta property="og:title" content="Abderrahmane Rachda – Consultant Cybersécurité">
-<meta property="og:description" content="GRC, gestion des risques & réponse aux incidents.">
+<title>Abderrahmane Rachda – Incident Response Manager | Ingénieur Cybersécurité</title>
+<meta name="description" content="Abderrahmane Rachda – Incident Response Manager et ingénieur en cybersécurité : réponse aux incidents, opérations SOC, GRC alignée NIST CSF et ISO/IEC 27001.">
+<meta property="og:title" content="Abderrahmane Rachda – Incident Response Manager">
+<meta property="og:image" content="https://it3888.github.io/assets/me.jpeg">
+<meta property="og:description" content="Réponse aux incidents, opérations SOC & GRC alignée NIST.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230b1220'/><text x='16' y='22' font-size='15' font-family='monospace' font-weight='700' fill='%2334d399' text-anchor='middle'>AR</text></svg>">
 <style>
   :root{
@@ -35,7 +36,13 @@
     radial-gradient(600px 300px at 85% 10%,rgba(56,189,248,.12),transparent 70%),
     radial-gradient(500px 300px at 10% 90%,rgba(52,211,153,.10),transparent 70%);pointer-events:none}
   header::after{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:44px 44px;opacity:.25;mask-image:radial-gradient(ellipse at center,#000 30%,transparent 75%);pointer-events:none}
-  .hero{position:relative;z-index:1}
+  .hero{position:relative;z-index:1;display:grid;grid-template-columns:1fr auto;gap:50px;align-items:center}
+  .photo{position:relative;width:260px;height:260px}
+  .photo img{width:100%;height:100%;object-fit:cover;object-position:center 20%;border-radius:50%;border:3px solid var(--bg);box-shadow:0 0 0 2px var(--accent),0 20px 60px rgba(0,0,0,.5)}
+  .photo::before{content:"";position:absolute;inset:-14px;border-radius:50%;border:1px dashed rgba(56,189,248,.45);animation:spin 40s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  @media(max-width:860px){.hero{grid-template-columns:1fr}.photo{width:170px;height:170px;order:-1}}
+  .soft{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
   .tag{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:.82rem;color:var(--accent);border:1px solid rgba(52,211,153,.35);background:rgba(52,211,153,.07);padding:5px 12px;border-radius:999px;margin-bottom:26px}
   .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 10px var(--accent);animation:p 2s infinite}
   @keyframes p{50%{opacity:.35}}
@@ -121,7 +128,7 @@
 
   .rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}
   .rv.in{opacity:1;transform:none}
-  @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.dot,.caret{animation:none}}
+  @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.dot,.caret,.photo::before{animation:none}}
 </style>
 </head>
 <body>
@@ -141,32 +148,37 @@
 
 <header>
   <div class="wrap hero">
+   <div>
     <div class="tag"><span class="dot"></span>Disponible pour de nouvelles opportunités</div>
     <h1>Abderrahmane<br><span class="grad">Rachda</span></h1>
     <p class="role">&gt; <b id="typed"></b><span class="caret">&nbsp;</span></p>
-    <p class="lead">Ingénieur en cybersécurité chez Société Générale African Business Services. J'ancre la gouvernance et l'analyse de risques dans les menaces réelles, grâce à une expérience opérationnelle en réponse aux incidents.</p>
+    <p class="lead">Ingénieur en cybersécurité et Incident Response Manager chez Société Générale African Business Services. Je coordonne les équipes SOC, CERT et IT sur tout le cycle de vie des incidents, de la détection au post-mortem, et je construis une sécurité mesurable alignée sur le NIST.</p>
     <div class="cta">
       <a class="btn p" href="#contact">Me contacter →</a>
-      <a class="btn s" href="#experience">Voir mon parcours</a>
+      <a class="btn s" href="assets/Abderrahmane_Rachda_CV_FR.pdf" download>⤓ CV (FR)</a>
+      <a class="btn s" href="assets/Abderrahmane_Rachda_CV_EN.pdf" download>⤓ CV (EN)</a>
     </div>
     <div class="stats">
-      <div class="stat"><b>NIST CSF</b><span>&amp; ISO/IEC 27001</span></div>
+      <div class="stat"><b>IR</b><span>Détection → post-mortem</span></div>
       <div class="stat"><b>6+</b><span>Certifications</span></div>
-      <div class="stat"><b>SOC · CERT</b><span>Coordination IR</span></div>
+      <div class="stat"><b>NIST CSF</b><span>&amp; ISO/IEC 27001</span></div>
       <div class="stat"><b>3</b><span>Langues</span></div>
     </div>
+   </div>
+    <div class="photo"><img src="assets/me.jpeg" alt="Photo d'Abderrahmane Rachda" width="260" height="260"></div>
   </div>
 </header>
 
 <section id="about">
   <div class="wrap">
     <p class="kicker">// 01 · à propos</p>
-    <h2>Entre gouvernance et terrain</h2>
+    <h2>Du SOC à la gouvernance</h2>
     <div class="about rv">
       <div>
-        <p>J'interviens en <strong>gouvernance, gestion des risques et conformité</strong> (NIST CSF, ISO/IEC 27001) : suivi des contrôles de sécurité, analyse de risque des dérogations, pilotage des plans de remédiation et PMO de projets cybersécurité.</p>
-        <p>Mon passage par la <strong>réponse aux incidents</strong> (coordination SOC, CERT et IT, investigations, post-mortems) me donne une vision concrète des menaces, que je mets au service de décisions de risque pragmatiques.</p>
-        <p>J'aime aussi automatiser : collecte de KPI, reporting et pipelines de données sécurité en Python.</p>
+        <p>Je suis spécialisé dans la <strong>gestion des incidents</strong>, les <strong>opérations SOC</strong> et la <strong>gouvernance de la sécurité alignée sur le NIST</strong>. Je coordonne les équipes SOC, CERT et IT sur l'ensemble du cycle de vie des incidents : détection, confinement, investigation, post-mortem et remédiation.</p>
+        <p>En parallèle, j'interviens en <strong>GRC</strong> (preuves de conformité, suivi des contrôles, analyse de risque des dérogations) et en <strong>PMO</strong> de projets cybersécurité, dont les campagnes de tests d'intrusion.</p>
+        <p>Je suis motivé par la construction d'une sécurité mesurable et résiliente dans des environnements exigeants, et j'aime automatiser : collecte de KPI et reporting en Python.</p>
+        <div class="soft"><span class="chip">Autonomie &amp; responsabilité</span><span class="chip">Sang-froid sous pression</span><span class="chip">Esprit d'analyse</span><span class="chip">Coordination transverse</span></div>
       </div>
       <ul class="card facts">
         <li><span>Poste</span>Incident Response Manager</li>
@@ -185,9 +197,14 @@
     <h2>Parcours professionnel</h2>
     <div class="tl">
       <div class="job card rv">
-        <div class="job-h"><h3>Incident Response Manager – GRC, PMO &amp; Réponse aux incidents</h3><span class="date">Août 2025 – Aujourd'hui</span></div>
+        <div class="job-h"><h3>Incident Response Manager</h3><span class="date">Août 2025 – Aujourd'hui</span></div>
         <p class="org">Société Générale African Business Services (SGABS)</p>
-        <div class="grp"><h4>Gouvernance, risques &amp; conformité</h4><ul>
+        <div class="grp"><h4>Réponse aux incidents</h4><ul>
+          <li>Pilotage de bout en bout de l'investigation et de la gestion des incidents : analyse, plans de remédiation, rapports post-incident et revues post-mortem.</li>
+          <li>Coordination des équipes SOC, CERT et IT pour une résolution rapide et efficace des incidents.</li>
+          <li>Investigation et traitement des alertes DLP, évaluation du risque métier et actions correctives.</li>
+        </ul></div>
+        <div class="grp"><h4>GRC – Gouvernance, risques &amp; conformité NIST</h4><ul>
           <li>Analyse de risque des dérogations de sécurité sur les applications en production : impact métier, mesures compensatoires, validation.</li>
           <li>Collecte et analyse des preuves de conformité pour évaluer l'efficacité des contrôles selon le NIST CSF.</li>
           <li>Suivi des contrôles de sécurité et pilotage des plans de remédiation jusqu'à leur clôture.</li>
@@ -198,18 +215,13 @@
           <li>Automatisation de la collecte et du reporting des KPI sécurité pour de grandes entités.</li>
           <li>Gestion des campagnes de tests d'intrusion et suivi de la qualité de service.</li>
         </ul></div>
-        <div class="grp"><h4>Réponse aux incidents</h4><ul>
-          <li>Pilotage de l'investigation et de la gestion des incidents, jusqu'aux rapports post-incident et post-mortems.</li>
-          <li>Coordination des équipes SOC, CERT et IT pour une résolution rapide.</li>
-          <li>Traitement des alertes DLP et évaluation du risque métier associé.</li>
-        </ul></div>
       </div>
       <div class="job card rv">
-        <div class="job-h"><h3>Stagiaire Ingénieur Cybersécurité – PFE</h3><span class="date">Févr. 2025 – Août 2025</span></div>
-        <p class="org">SGABS</p>
+        <div class="job-h"><h3>Stagiaire Ingénieur Cybersécurité – Réponse aux incidents</h3><span class="date">Févr. 2025 – Août 2025</span></div>
+        <p class="org">SGABS · Projet de Fin d'Études (PFE)</p>
         <div class="grp"><h4>SOC Nouvelle Génération aligné NIST CSF</h4><ul>
-          <li>Conception d'un dispositif couvrant les cinq fonctions : Identify, Protect, Detect, Respond, Recover.</li>
-          <li>Automatisation de la réponse à incident par des playbooks, garantissant le respect des SLA.</li>
+          <li>Conception et exploitation d'un SOC couvrant les cinq fonctions : Identify, Protect, Detect, Respond, Recover.</li>
+          <li>Automatisation de la réponse à incident via des playbooks contextualisés, garantissant le respect des SLA et un confinement rapide.</li>
           <li>Centralisation des données forensiques pour l'identification des causes racines.</li>
         </ul></div>
       </div>
@@ -249,12 +261,14 @@
     <p class="kicker">// 04 · compétences</p>
     <h2>Compétences</h2>
     <div class="skills">
-      <div class="card rv"><h3>Gouvernance &amp; conformité</h3><div class="chips"><span class="chip">ISO/IEC 27001:2022</span><span class="chip">ISO/IEC 27002</span><span class="chip">NIST CSF</span><span class="chip">Suivi des contrôles</span><span class="chip">Preuves de conformité</span></div></div>
-      <div class="card rv"><h3>Gestion des risques</h3><div class="chips"><span class="chip">Analyse de risque</span><span class="chip">Dérogations</span><span class="chip">Mesures compensatoires</span><span class="chip">Plans de remédiation</span></div></div>
-      <div class="card rv"><h3>Pilotage &amp; reporting</h3><div class="chips"><span class="chip">PMO</span><span class="chip">KPI sécurité</span><span class="chip">Tableaux de bord</span><span class="chip">Parties prenantes</span></div></div>
-      <div class="card rv"><h3>Opérations sécurité</h3><div class="chips"><span class="chip">Defender for Endpoint</span><span class="chip">Splunk</span><span class="chip">Elastic</span><span class="chip">Wazuh</span><span class="chip">TheHive</span><span class="chip">Cortex</span><span class="chip">MISP</span><span class="chip">Symantec DLP</span></div></div>
-      <div class="card rv"><h3>Vulnérabilités &amp; accès</h3><div class="chips"><span class="chip">Qualys</span><span class="chip">WALLIX Bastion (PAM)</span><span class="chip">Tests d'intrusion</span></div></div>
-      <div class="card rv"><h3>Technique</h3><div class="chips"><span class="chip">Active Directory</span><span class="chip">Windows</span><span class="chip">Linux</span><span class="chip">VMware</span><span class="chip">Python</span><span class="chip">SQL</span></div></div>
+      <div class="card rv"><h3>Réponse aux incidents &amp; CTI</h3><div class="chips"><span class="chip">TheHive</span><span class="chip">Cortex</span><span class="chip">MISP</span><span class="chip">Symantec DLP</span><span class="chip">Post-mortem</span></div></div>
+      <div class="card rv"><h3>SOC, EDR &amp; détection</h3><div class="chips"><span class="chip">Defender for Endpoint (EDR)</span><span class="chip">Splunk</span><span class="chip">Elastic Stack</span><span class="chip">Wazuh</span><span class="chip">IDS/IPS (pfSense)</span></div></div>
+      <div class="card rv"><h3>Gouvernance &amp; référentiels</h3><div class="chips"><span class="chip">ISO/IEC 27001:2022</span><span class="chip">ISO/IEC 27002</span><span class="chip">NIST CSF</span><span class="chip">Preuves de conformité</span><span class="chip">Analyse de risque</span></div></div>
+      <div class="card rv"><h3>Sécurité offensive</h3><div class="chips"><span class="chip">Tests d'intrusion</span><span class="chip">Metasploit</span><span class="chip">Burp Suite</span><span class="chip">Nmap</span><span class="chip">MITRE Caldera</span></div></div>
+      <div class="card rv"><h3>Vulnérabilités &amp; accès à privilèges</h3><div class="chips"><span class="chip">Qualys</span><span class="chip">WALLIX Bastion (PAM)</span></div></div>
+      <div class="card rv"><h3>IA &amp; sécurité des données</h3><div class="chips"><span class="chip">Machine Learning</span><span class="chip">MITRE ATLAS</span><span class="chip">Sécurité des LLM</span></div></div>
+      <div class="card rv"><h3>Pilotage &amp; reporting</h3><div class="chips"><span class="chip">PMO</span><span class="chip">Automatisation des KPI</span><span class="chip">Reporting Python</span></div></div>
+      <div class="card rv"><h3>Systèmes &amp; programmation</h3><div class="chips"><span class="chip">Active Directory</span><span class="chip">Windows</span><span class="chip">Linux</span><span class="chip">VMware</span><span class="chip">Python</span><span class="chip">C</span><span class="chip">C++</span><span class="chip">SQL</span></div></div>
     </div>
 
     <p class="kicker" style="margin-top:70px">// certifications</p>
@@ -278,10 +292,12 @@
   <div class="wrap">
     <p class="kicker">// 05 · contact</p>
     <h2>Travaillons ensemble</h2>
-    <p class="lead">Ouvert aux opportunités en GRC, gestion des risques et réponse aux incidents. N'hésitez pas à me contacter.</p>
+    <p class="lead">Ouvert aux opportunités en réponse aux incidents, opérations SOC et GRC. N'hésitez pas à me contacter ou à télécharger mon CV.</p>
     <div class="cta">
       <a class="btn p" href="mailto:rachda.pro31@gmail.com">✉ rachda.pro31@gmail.com</a>
       <a class="btn s" id="linkedin" href="https://www.linkedin.com/in/-rachda" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="btn s" href="assets/Abderrahmane_Rachda_CV_FR.pdf" download>⤓ CV (FR)</a>
+      <a class="btn s" href="assets/Abderrahmane_Rachda_CV_EN.pdf" download>⤓ CV (EN)</a>
     </div>
   </div>
 </section>
@@ -290,7 +306,7 @@
 
 <script>
   document.getElementById('y').textContent = new Date().getFullYear();
-  const roles = ["Consultant Cybersécurité","GRC · NIST CSF · ISO 27001","Gestion des risques","Réponse aux incidents"];
+  const roles = ["Incident Response Manager","Ingénieur en Cybersécurité","Opérations SOC · CERT","GRC · NIST CSF · ISO 27001"];
   const el = document.getElementById('typed');
   let r = 0, i = 0, del = false;
   (function tick(){
