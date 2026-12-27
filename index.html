@@ -77,6 +77,11 @@
   .facts li{list-style:none;display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px dashed var(--line);font-size:.93rem}
   .facts li:last-child{border:0}
   .facts span{color:var(--muted)}
+  .facts em{font-style:normal;text-align:right}
+  .lang{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;font-family:var(--mono);font-size:.8rem}
+  .lang button{background:none;border:0;color:var(--muted);padding:6px 10px;cursor:pointer;font:inherit}
+  .lang button.on{background:var(--accent);color:#04120c;font-weight:700}
+  .navr{display:flex;align-items:center;gap:26px}
   @media(max-width:800px){.about{grid-template-columns:1fr}}
 
   /* timeline */
@@ -136,56 +141,59 @@
 <nav>
   <div class="wrap">
     <a href="#" class="logo">~/rachda<span>_</span></a>
+    <div class="navr">
     <ul>
-      <li><a href="#about">À propos</a></li>
-      <li><a href="#experience">Expérience</a></li>
-      <li><a href="#projects">Projets</a></li>
-      <li><a href="#skills">Compétences</a></li>
+      <li><a href="#about" data-en="About">À propos</a></li>
+      <li><a href="#experience" data-en="Experience">Expérience</a></li>
+      <li><a href="#projects" data-en="Projects">Projets</a></li>
+      <li><a href="#skills" data-en="Skills">Compétences</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
+    <div class="lang" role="group" aria-label="Langue / Language"><button type="button" data-l="fr">FR</button><button type="button" data-l="en">EN</button></div>
+    </div>
   </div>
 </nav>
 
 <header>
   <div class="wrap hero">
    <div>
-    <div class="tag"><span class="dot"></span>Disponible pour de nouvelles opportunités</div>
+    <div class="tag"><span class="dot"></span><span data-en="Open to new opportunities">Disponible pour de nouvelles opportunités</span></div>
     <h1>Abderrahmane<br><span class="grad">Rachda</span></h1>
     <p class="role">&gt; <b id="typed"></b><span class="caret">&nbsp;</span></p>
-    <p class="lead">Ingénieur en cybersécurité et Incident Response Manager chez Société Générale African Business Services. Je coordonne les équipes SOC, CERT et IT sur tout le cycle de vie des incidents, de la détection au post-mortem, et je construis une sécurité mesurable alignée sur le NIST.</p>
+    <p class="lead" data-en="Cybersecurity engineer and Incident Response Manager at Société Générale African Business Services. I coordinate SOC, CERT and IT teams across the full incident lifecycle, from detection to post-mortem, and build measurable, NIST-aligned security.">Ingénieur en cybersécurité et Incident Response Manager chez Société Générale African Business Services. Je coordonne les équipes SOC, CERT et IT sur tout le cycle de vie des incidents, de la détection au post-mortem, et je construis une sécurité mesurable alignée sur le NIST.</p>
     <div class="cta">
-      <a class="btn p" href="#contact">Me contacter →</a>
+      <a class="btn p" href="#contact" data-en="Get in touch →">Me contacter →</a>
       <a class="btn s" href="assets/Abderrahmane_Rachda_CV_FR.pdf" download>⤓ CV (FR)</a>
       <a class="btn s" href="assets/Abderrahmane_Rachda_CV_EN.pdf" download>⤓ CV (EN)</a>
     </div>
     <div class="stats">
-      <div class="stat"><b>IR</b><span>Détection → post-mortem</span></div>
+      <div class="stat"><b>IR</b><span data-en="Detection → post-mortem">Détection → post-mortem</span></div>
       <div class="stat"><b>6+</b><span>Certifications</span></div>
       <div class="stat"><b>NIST CSF</b><span>&amp; ISO/IEC 27001</span></div>
-      <div class="stat"><b>3</b><span>Langues</span></div>
+      <div class="stat"><b>3</b><span data-en="Languages">Langues</span></div>
     </div>
    </div>
-    <div class="photo"><img src="assets/me.jpeg" alt="Photo d'Abderrahmane Rachda" width="260" height="260"></div>
+    <div class="photo"><img src="assets/me.jpeg" alt="Abderrahmane Rachda" width="260" height="260"></div>
   </div>
 </header>
 
 <section id="about">
   <div class="wrap">
-    <p class="kicker">// 01 · à propos</p>
-    <h2>Du SOC à la gouvernance</h2>
+    <p class="kicker" data-en="// 01 · about">// 01 · à propos</p>
+    <h2 data-en="From the SOC to governance">Du SOC à la gouvernance</h2>
     <div class="about rv">
       <div>
-        <p>Je suis spécialisé dans la <strong>gestion des incidents</strong>, les <strong>opérations SOC</strong> et la <strong>gouvernance de la sécurité alignée sur le NIST</strong>. Je coordonne les équipes SOC, CERT et IT sur l'ensemble du cycle de vie des incidents : détection, confinement, investigation, post-mortem et remédiation.</p>
-        <p>En parallèle, j'interviens en <strong>GRC</strong> (preuves de conformité, suivi des contrôles, analyse de risque des dérogations) et en <strong>PMO</strong> de projets cybersécurité, dont les campagnes de tests d'intrusion.</p>
-        <p>Je suis motivé par la construction d'une sécurité mesurable et résiliente dans des environnements exigeants, et j'aime automatiser : collecte de KPI et reporting en Python.</p>
-        <div class="soft"><span class="chip">Autonomie &amp; responsabilité</span><span class="chip">Sang-froid sous pression</span><span class="chip">Esprit d'analyse</span><span class="chip">Coordination transverse</span></div>
+        <p data-en="I specialize in &lt;strong&gt;incident handling&lt;/strong&gt;, &lt;strong&gt;SOC operations&lt;/strong&gt; and &lt;strong&gt;NIST-aligned security governance&lt;/strong&gt;. I coordinate SOC, CERT and IT teams across the full incident lifecycle: detection, containment, investigation, post-mortem and remediation.">Je suis spécialisé dans la <strong>gestion des incidents</strong>, les <strong>opérations SOC</strong> et la <strong>gouvernance de la sécurité alignée sur le NIST</strong>. Je coordonne les équipes SOC, CERT et IT sur l'ensemble du cycle de vie des incidents : détection, confinement, investigation, post-mortem et remédiation.</p>
+        <p data-en="I also work on &lt;strong&gt;GRC&lt;/strong&gt; (compliance evidence, control monitoring, risk assessment of security exceptions) and act as &lt;strong&gt;PMO&lt;/strong&gt; for cybersecurity projects, including penetration testing campaigns.">En parallèle, j'interviens en <strong>GRC</strong> (preuves de conformité, suivi des contrôles, analyse de risque des dérogations) et en <strong>PMO</strong> de projets cybersécurité, dont les campagnes de tests d'intrusion.</p>
+        <p data-en="I&#x27;m driven to build measurable, resilient security in demanding environments, and I enjoy automation: KPI collection and Python reporting.">Je suis motivé par la construction d'une sécurité mesurable et résiliente dans des environnements exigeants, et j'aime automatiser : collecte de KPI et reporting en Python.</p>
+        <div class="soft"><span class="chip" data-en="Ownership &amp;amp; autonomy">Autonomie &amp; responsabilité</span><span class="chip" data-en="Composure under pressure">Sang-froid sous pression</span><span class="chip" data-en="Analytical problem-solving">Esprit d'analyse</span><span class="chip" data-en="Cross-team coordination">Coordination transverse</span></div>
       </div>
       <ul class="card facts">
-        <li><span>Poste</span>Incident Response Manager</li>
-        <li><span>Entreprise</span>SGABS</li>
-        <li><span>Formation</span>Ingénieur d'État, ENSA Khouribga</li>
-        <li><span>Localisation</span>Maroc</li>
-        <li><span>Langues</span>Arabe · Français · Anglais</li>
+        <li><span data-en="Role">Poste</span>Incident Response Manager</li>
+        <li><span data-en="Company">Entreprise</span>SGABS</li>
+        <li><span data-en="Education">Formation</span><em data-en="Engineering degree, ENSA Khouribga">Ingénieur d'État, ENSA Khouribga</em></li>
+        <li><span data-en="Location">Localisation</span><em data-en="Morocco">Maroc</em></li>
+        <li><span data-en="Languages">Langues</span><em data-en="Arabic · French · English">Arabe · Français · Anglais</em></li>
       </ul>
     </div>
   </div>
@@ -193,36 +201,36 @@
 
 <section id="experience">
   <div class="wrap">
-    <p class="kicker">// 02 · expérience</p>
-    <h2>Parcours professionnel</h2>
+    <p class="kicker" data-en="// 02 · experience">// 02 · expérience</p>
+    <h2 data-en="Professional experience">Parcours professionnel</h2>
     <div class="tl">
       <div class="job card rv">
-        <div class="job-h"><h3>Incident Response Manager</h3><span class="date">Août 2025 – Aujourd'hui</span></div>
+        <div class="job-h"><h3>Incident Response Manager</h3><span class="date" data-en="Aug 2025 – Present">Août 2025 – Aujourd'hui</span></div>
         <p class="org">Société Générale African Business Services (SGABS)</p>
-        <div class="grp"><h4>Réponse aux incidents</h4><ul>
-          <li>Pilotage de bout en bout de l'investigation et de la gestion des incidents : analyse, plans de remédiation, rapports post-incident et revues post-mortem.</li>
-          <li>Coordination des équipes SOC, CERT et IT pour une résolution rapide et efficace des incidents.</li>
-          <li>Investigation et traitement des alertes DLP, évaluation du risque métier et actions correctives.</li>
+        <div class="grp"><h4 data-en="Incident response">Réponse aux incidents</h4><ul>
+          <li data-en="Lead the investigation and management of security incidents end to end: analysis, remediation plans, post-incident reports and post-mortem reviews.">Pilotage de bout en bout de l'investigation et de la gestion des incidents : analyse, plans de remédiation, rapports post-incident et revues post-mortem.</li>
+          <li data-en="Coordinate SOC, CERT and IT teams to drive timely and effective incident resolution.">Coordination des équipes SOC, CERT et IT pour une résolution rapide et efficace des incidents.</li>
+          <li data-en="Investigate and handle DLP alerts, assessing business risk and implementing corrective actions.">Investigation et traitement des alertes DLP, évaluation du risque métier et actions correctives.</li>
         </ul></div>
-        <div class="grp"><h4>GRC – Gouvernance, risques &amp; conformité NIST</h4><ul>
-          <li>Analyse de risque des dérogations de sécurité sur les applications en production : impact métier, mesures compensatoires, validation.</li>
-          <li>Collecte et analyse des preuves de conformité pour évaluer l'efficacité des contrôles selon le NIST CSF.</li>
-          <li>Suivi des contrôles de sécurité et pilotage des plans de remédiation jusqu'à leur clôture.</li>
-          <li>Pilotage de la remédiation des vulnérabilités (Qualys) : priorisation par le risque, planification et validation des correctifs.</li>
+        <div class="grp"><h4 data-en="GRC – Governance, risk &amp;amp; NIST compliance">GRC – Gouvernance, risques &amp; conformité NIST</h4><ul>
+          <li data-en="Assess risk for security exceptions on production applications: business impact, compensating controls, waiver validation.">Analyse de risque des dérogations de sécurité sur les applications en production : impact métier, mesures compensatoires, validation.</li>
+          <li data-en="Collect and analyze compliance evidence to validate the effectiveness of security controls against the NIST CSF.">Collecte et analyse des preuves de conformité pour évaluer l'efficacité des contrôles selon le NIST CSF.</li>
+          <li data-en="Monitor security controls and drive remediation plans through to closure.">Suivi des contrôles de sécurité et pilotage des plans de remédiation jusqu'à leur clôture.</li>
+          <li data-en="Drive vulnerability remediation (Qualys): risk-based prioritization, planning and validation of fixes.">Pilotage de la remédiation des vulnérabilités (Qualys) : priorisation par le risque, planification et validation des correctifs.</li>
         </ul></div>
-        <div class="grp"><h4>PMO – Projets cybersécurité</h4><ul>
-          <li>Pilotage de projets de bout en bout : planification, suivi, coordination des parties prenantes, levée des blocages.</li>
-          <li>Automatisation de la collecte et du reporting des KPI sécurité pour de grandes entités.</li>
-          <li>Gestion des campagnes de tests d'intrusion et suivi de la qualité de service.</li>
+        <div class="grp"><h4 data-en="PMO – Cybersecurity projects">PMO – Projets cybersécurité</h4><ul>
+          <li data-en="Run projects end to end: planning, progress tracking, stakeholder coordination and unblocking.">Pilotage de projets de bout en bout : planification, suivi, coordination des parties prenantes, levée des blocages.</li>
+          <li data-en="Automated the collection and reporting of security KPIs for large entities.">Automatisation de la collecte et du reporting des KPI sécurité pour de grandes entités.</li>
+          <li data-en="Manage penetration testing campaigns and monitor service quality.">Gestion des campagnes de tests d'intrusion et suivi de la qualité de service.</li>
         </ul></div>
       </div>
       <div class="job card rv">
-        <div class="job-h"><h3>Stagiaire Ingénieur Cybersécurité – Réponse aux incidents</h3><span class="date">Févr. 2025 – Août 2025</span></div>
-        <p class="org">SGABS · Projet de Fin d'Études (PFE)</p>
-        <div class="grp"><h4>SOC Nouvelle Génération aligné NIST CSF</h4><ul>
-          <li>Conception et exploitation d'un SOC couvrant les cinq fonctions : Identify, Protect, Detect, Respond, Recover.</li>
-          <li>Automatisation de la réponse à incident via des playbooks contextualisés, garantissant le respect des SLA et un confinement rapide.</li>
-          <li>Centralisation des données forensiques pour l'identification des causes racines.</li>
+        <div class="job-h"><h3 data-en="Cybersecurity Engineering Intern – Incident Response">Stagiaire Ingénieur Cybersécurité – Réponse aux incidents</h3><span class="date" data-en="Feb 2025 – Aug 2025">Févr. 2025 – Août 2025</span></div>
+        <p class="org" data-en="SGABS · Final-year engineering project">SGABS · Projet de Fin d'Études (PFE)</p>
+        <div class="grp"><h4 data-en="Next-Generation SOC aligned with NIST CSF">SOC Nouvelle Génération aligné NIST CSF</h4><ul>
+          <li data-en="Designed and operated a SOC covering all five functions: Identify, Protect, Detect, Respond, Recover.">Conception et exploitation d'un SOC couvrant les cinq fonctions : Identify, Protect, Detect, Respond, Recover.</li>
+          <li data-en="Automated incident response through contextualized playbooks, ensuring SLA compliance and rapid containment.">Automatisation de la réponse à incident via des playbooks contextualisés, garantissant le respect des SLA et un confinement rapide.</li>
+          <li data-en="Centralized forensic data to support root-cause analysis.">Centralisation des données forensiques pour l'identification des causes racines.</li>
         </ul></div>
       </div>
     </div>
@@ -231,25 +239,25 @@
 
 <section id="projects">
   <div class="wrap">
-    <p class="kicker">// 03 · projets</p>
-    <h2>Projets</h2>
+    <p class="kicker" data-en="// 03 · projects">// 03 · projets</p>
+    <h2 data-en="Projects">Projets</h2>
     <div class="grid">
       <div class="card proj rv">
         <div class="ic">01</div>
-        <h3>SOC Nouvelle Génération</h3>
-        <p>Projet de fin d'études : conception d'un SOC aligné sur les cinq fonctions du NIST CSF, avec réponse à incident automatisée par playbooks et centralisation forensique.</p>
+        <h3 data-en="Next-Generation SOC">SOC Nouvelle Génération</h3>
+        <p data-en="Final-year project: design of a SOC aligned with the five NIST CSF functions, with playbook-driven automated incident response and centralized forensics.">Projet de fin d'études : conception d'un SOC aligné sur les cinq fonctions du NIST CSF, avec réponse à incident automatisée par playbooks et centralisation forensique.</p>
         <div class="chips"><span class="chip">NIST CSF</span><span class="chip">TheHive</span><span class="chip">Cortex</span><span class="chip">MISP</span><span class="chip">Wazuh</span></div>
       </div>
       <div class="card proj rv">
         <div class="ic">02</div>
-        <h3>Pipeline KPI Cyber Hygiene</h3>
-        <p>Automatisation en Python de l'extraction des rapports (Outlook), du traitement des données et du calcul des KPI d'hygiène cyber pour fiabiliser les tableaux de bord de pilotage.</p>
-        <div class="chips"><span class="chip">Python</span><span class="chip">pandas</span><span class="chip">Automatisation</span><span class="chip">Reporting</span></div>
+        <h3 data-en="Cyber Hygiene KPI Pipeline">Pipeline KPI Cyber Hygiene</h3>
+        <p data-en="Python automation of report extraction (Outlook), data processing and cyber hygiene KPI computation, making management dashboards reliable.">Automatisation en Python de l'extraction des rapports (Outlook), du traitement des données et du calcul des KPI d'hygiène cyber pour fiabiliser les tableaux de bord de pilotage.</p>
+        <div class="chips"><span class="chip">Python</span><span class="chip">pandas</span><span class="chip" data-en="Automation">Automatisation</span><span class="chip">Reporting</span></div>
       </div>
       <div class="card proj rv">
         <div class="ic">03</div>
         <h3>AI Security Lab</h3>
-        <p>Laboratoire de sécurité des LLM : scénarios de prompt injection, extraction de secrets et attaques sur des systèmes RAG, pour comprendre et tester les défenses.</p>
+        <p data-en="LLM security lab: prompt injection scenarios, secret extraction and attacks on RAG systems, to understand and test defenses.">Laboratoire de sécurité des LLM : scénarios de prompt injection, extraction de secrets et attaques sur des systèmes RAG, pour comprendre et tester les défenses.</p>
         <div class="chips"><span class="chip">Python</span><span class="chip">LLM</span><span class="chip">RAG</span><span class="chip">Prompt injection</span></div>
       </div>
     </div>
@@ -258,22 +266,22 @@
 
 <section id="skills">
   <div class="wrap">
-    <p class="kicker">// 04 · compétences</p>
-    <h2>Compétences</h2>
+    <p class="kicker" data-en="// 04 · skills">// 04 · compétences</p>
+    <h2 data-en="Skills">Compétences</h2>
     <div class="skills">
-      <div class="card rv"><h3>Réponse aux incidents &amp; CTI</h3><div class="chips"><span class="chip">TheHive</span><span class="chip">Cortex</span><span class="chip">MISP</span><span class="chip">Symantec DLP</span><span class="chip">Post-mortem</span></div></div>
-      <div class="card rv"><h3>SOC, EDR &amp; détection</h3><div class="chips"><span class="chip">Defender for Endpoint (EDR)</span><span class="chip">Splunk</span><span class="chip">Elastic Stack</span><span class="chip">Wazuh</span><span class="chip">IDS/IPS (pfSense)</span></div></div>
-      <div class="card rv"><h3>Gouvernance &amp; référentiels</h3><div class="chips"><span class="chip">ISO/IEC 27001:2022</span><span class="chip">ISO/IEC 27002</span><span class="chip">NIST CSF</span><span class="chip">Preuves de conformité</span><span class="chip">Analyse de risque</span></div></div>
-      <div class="card rv"><h3>Sécurité offensive</h3><div class="chips"><span class="chip">Tests d'intrusion</span><span class="chip">Metasploit</span><span class="chip">Burp Suite</span><span class="chip">Nmap</span><span class="chip">MITRE Caldera</span></div></div>
-      <div class="card rv"><h3>Vulnérabilités &amp; accès à privilèges</h3><div class="chips"><span class="chip">Qualys</span><span class="chip">WALLIX Bastion (PAM)</span></div></div>
-      <div class="card rv"><h3>IA &amp; sécurité des données</h3><div class="chips"><span class="chip">Machine Learning</span><span class="chip">MITRE ATLAS</span><span class="chip">Sécurité des LLM</span></div></div>
-      <div class="card rv"><h3>Pilotage &amp; reporting</h3><div class="chips"><span class="chip">PMO</span><span class="chip">Automatisation des KPI</span><span class="chip">Reporting Python</span></div></div>
-      <div class="card rv"><h3>Systèmes &amp; programmation</h3><div class="chips"><span class="chip">Active Directory</span><span class="chip">Windows</span><span class="chip">Linux</span><span class="chip">VMware</span><span class="chip">Python</span><span class="chip">C</span><span class="chip">C++</span><span class="chip">SQL</span></div></div>
+      <div class="card rv"><h3 data-en="Incident response &amp;amp; CTI">Réponse aux incidents &amp; CTI</h3><div class="chips"><span class="chip">TheHive</span><span class="chip">Cortex</span><span class="chip">MISP</span><span class="chip">Symantec DLP</span><span class="chip">Post-mortem</span></div></div>
+      <div class="card rv"><h3 data-en="SOC, EDR &amp;amp; detection">SOC, EDR &amp; détection</h3><div class="chips"><span class="chip">Defender for Endpoint (EDR)</span><span class="chip">Splunk</span><span class="chip">Elastic Stack</span><span class="chip">Wazuh</span><span class="chip">IDS/IPS (pfSense)</span></div></div>
+      <div class="card rv"><h3 data-en="Governance &amp;amp; frameworks">Gouvernance &amp; référentiels</h3><div class="chips"><span class="chip">ISO/IEC 27001:2022</span><span class="chip">ISO/IEC 27002</span><span class="chip">NIST CSF</span><span class="chip" data-en="Compliance evidence">Preuves de conformité</span><span class="chip" data-en="Risk assessment">Analyse de risque</span></div></div>
+      <div class="card rv"><h3 data-en="Offensive security">Sécurité offensive</h3><div class="chips"><span class="chip" data-en="Penetration testing">Tests d'intrusion</span><span class="chip">Metasploit</span><span class="chip">Burp Suite</span><span class="chip">Nmap</span><span class="chip">MITRE Caldera</span></div></div>
+      <div class="card rv"><h3 data-en="Vulnerability &amp;amp; privileged access">Vulnérabilités &amp; accès à privilèges</h3><div class="chips"><span class="chip">Qualys</span><span class="chip">WALLIX Bastion (PAM)</span></div></div>
+      <div class="card rv"><h3 data-en="AI &amp;amp; data security">IA &amp; sécurité des données</h3><div class="chips"><span class="chip">Machine Learning</span><span class="chip">MITRE ATLAS</span><span class="chip" data-en="LLM security">Sécurité des LLM</span></div></div>
+      <div class="card rv"><h3 data-en="Project management &amp;amp; reporting">Pilotage &amp; reporting</h3><div class="chips"><span class="chip">PMO</span><span class="chip" data-en="KPI automation">Automatisation des KPI</span><span class="chip" data-en="Python reporting">Reporting Python</span></div></div>
+      <div class="card rv"><h3 data-en="Systems &amp;amp; programming">Systèmes &amp; programmation</h3><div class="chips"><span class="chip">Active Directory</span><span class="chip">Windows</span><span class="chip">Linux</span><span class="chip">VMware</span><span class="chip">Python</span><span class="chip">C</span><span class="chip">C++</span><span class="chip">SQL</span></div></div>
     </div>
 
     <p class="kicker" style="margin-top:70px">// certifications</p>
     <div class="certs">
-      <div class="card cert wip rv"><div class="b">◔</div><div>HTB CPTS<small>En cours</small></div></div>
+      <div class="card cert wip rv"><div class="b">◔</div><div>HTB CPTS<small data-en="In progress">En cours</small></div></div>
       <div class="card cert rv"><div class="b">✓</div><div>Cisco Ethical Hacker<small>Cisco</small></div></div>
       <div class="card cert rv"><div class="b">✓</div><div>Cloud Security<small>AWS Academy</small></div></div>
       <div class="card cert rv"><div class="b">✓</div><div>SOC Level 1 &amp; 2<small>TryHackMe</small></div></div>
@@ -282,7 +290,7 @@
     </div>
 
     <div class="card edu rv">
-      <div><p class="kicker" style="margin:0 0 4px">// formation</p><h3>Diplôme d'Ingénieur d'État – Réseaux Intelligents &amp; Cybersécurité</h3><p>ENSA Khouribga</p></div>
+      <div><p class="kicker" style="margin:0 0 4px" data-en="// education">// formation</p><h3 data-en="Master&#x27;s Degree in Engineering – Smart Networks &amp;amp; Cybersecurity">Diplôme d'Ingénieur d'État – Réseaux Intelligents &amp; Cybersécurité</h3><p>ENSA Khouribga</p></div>
       <span class="date">2020 – 2025</span>
     </div>
   </div>
@@ -291,8 +299,8 @@
 <section id="contact">
   <div class="wrap">
     <p class="kicker">// 05 · contact</p>
-    <h2>Travaillons ensemble</h2>
-    <p class="lead">Ouvert aux opportunités en réponse aux incidents, opérations SOC et GRC. N'hésitez pas à me contacter ou à télécharger mon CV.</p>
+    <h2 data-en="Let&#x27;s work together">Travaillons ensemble</h2>
+    <p class="lead" data-en="Open to opportunities in incident response, SOC operations and GRC. Feel free to reach out or download my resume.">Ouvert aux opportunités en réponse aux incidents, opérations SOC et GRC. N'hésitez pas à me contacter ou à télécharger mon CV.</p>
     <div class="cta">
       <a class="btn p" href="mailto:rachda.pro31@gmail.com">✉ rachda.pro31@gmail.com</a>
       <a class="btn s" id="linkedin" href="https://www.linkedin.com/in/-rachda" target="_blank" rel="noopener">LinkedIn ↗</a>
@@ -302,13 +310,35 @@
   </div>
 </section>
 
-<footer>© <span id="y"></span> Abderrahmane Rachda · Fait au Maroc</footer>
+<footer>© <span id="y"></span> Abderrahmane Rachda · <span data-en="Made in Morocco">Fait au Maroc</span></footer>
 
 <script>
   document.getElementById('y').textContent = new Date().getFullYear();
-  const roles = ["Incident Response Manager","Ingénieur en Cybersécurité","Opérations SOC · CERT","GRC · NIST CSF · ISO 27001"];
+  const ROLES = {
+    fr: ["Incident Response Manager","Ingénieur en Cybersécurité","Opérations SOC · CERT","GRC · NIST CSF · ISO 27001"],
+    en: ["Incident Response Manager","Cybersecurity Engineer","SOC · CERT Operations","GRC · NIST CSF · ISO 27001"]
+  };
+  const TITLES = {
+    fr: "Abderrahmane Rachda – Incident Response Manager | Ingénieur Cybersécurité",
+    en: "Abderrahmane Rachda – Incident Response Manager | Cybersecurity Engineer"
+  };
+  let roles = ROLES.fr;
+  const nodes = document.querySelectorAll('[data-en]');
+  nodes.forEach(n => n.dataset.fr = n.innerHTML);
+  function setLang(l){
+    nodes.forEach(n => n.innerHTML = n.dataset[l]);
+    document.documentElement.lang = l;
+    document.title = TITLES[l];
+    roles = ROLES[l]; r = 0; i = 0; del = false;
+    document.querySelectorAll('.lang button').forEach(b => b.classList.toggle('on', b.dataset.l === l));
+    try { localStorage.setItem('lang', l); } catch(e) {}
+  }
+  document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.l)));
   const el = document.getElementById('typed');
-  let r = 0, i = 0, del = false;
+  var r = 0, i = 0, del = false;
+  const q = new URLSearchParams(location.search).get('lang');
+  let saved = null; try { saved = localStorage.getItem('lang'); } catch(e) {}
+  setLang(q === 'en' || q === 'fr' ? q : saved || ((navigator.language || 'fr').toLowerCase().startsWith('fr') ? 'fr' : 'en'));
   (function tick(){
     const w = roles[r];
     el.textContent = w.slice(0, i);
